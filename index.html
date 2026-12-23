@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuietSpace - Home</title>
+    <link rel="stylesheet" href="src/css/style.css">
+    <script src="src/js/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>QuietSpace</h1>
+        <p>A place to express yourself freely.</p>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/pages/profile.html">Profile</a>
+            <a href="/pages/about.html">About</a>
+            <a href="/pages/settings.html">Settings</a>
+            <a href="/pages/login.html">Login</a>
+            <a href="/pages/signup.html">Sign Up</a>
+            <a href="/docs">API Docs</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Home Feed</h2>
+        <p>Share your thoughts with others. Log in to post.</p>
+        <form id="postForm">
+            <label for="postContent">Write a post:</label>
+            <textarea id="postContent" required></textarea>
+            <button type="submit">Post</button>
+        </form>
+        <h3>Recent Posts</h3>
+        <div id="feed">Loading posts...</div>
+    </main>
+    <footer><p>&copy; 2026 QuietSpace</p></footer>
+</body>
+</html>
